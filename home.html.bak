@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/styles.css">
+
+    
+</head>
+
+<meta charset="utf-8">
+<body>
+
+    <title> supermarket</title>
+    <div class="header"> <marquee>Welcome to  ALMatari Subermarcet</marquee></div>
+    
+
+    <div class="navigation">
+    <ul >
+        <li><a href="index.html">Home</a></li>
+       <li><a href="Produce.html">produce</a></li>
+       <li><a href="dairy.html"> Dairy</a></li>
+       <li><a href="Drinks.html"> Drinks </a></li>
+       <li><a href="Cosmetics.html">Cosmetics</a></li>  
+       <li><a href="contact.html">contact</a></li> 
+       <li><a href="Login.html">Login</a></li>
+
+   
+   </ul>
+   </div> 
+</body>
+
+<div class="log">
+                 
+    <a href="log.html" > BUY NOW</a>
+       
+           
+             </div> <br>
+
+  <div  >
+    <div class="item">
+        <h1>Cosmetics</h1>    
+    <img src="../photo/cosmetics.jpg" height ="200px"  width="200px">
+   <p>You  can find shampoo ,lotion ........</p>
+</div>
+
+    <div class="item">
+        <h1>dairy</h1> 
+    <img src="../photo/dairy.jpg"height="200px"  width="200px">
+    <p> you can find here milk and chease ...... </p>
+    </div>
+    <div class="item">
+        <h1>detergent</h1>
+    <img src="../photo/detergent.jpeg"height="200px"  width="200px">
+    <p> You can find powerfull Detergent .</p>
+    </div>
+    <div class="item">
+        <h1>drinks</h1>
+    <img src="../photo/drinks.jpg" height="200px" width="200px">
+    <p> You can find the diffrent juice and water and pepsi.</p>
+    </div>
+    <div class="item">
+        <h1>produce</h1>
+    <img src="../photo/produce.jpg"  height="200px"  width="200px">
+    <p>you can find here fresh fruit and vegetables.</p>
+</div>
+    
+
+
+
+
+<footer >
+    <br><br><br><br><br><br>
+     <div id="footer">
+         <br><br>
+                  <p> Design by <a href="/" target="_blank"  color="red" >Abrar ALMatari@gmail.com</a></p>
+                  
+               <a href="FQS.html"><img src="../photo/facebook-dreamstale25.png" height="30px" width="30px"></a>
+               <a href="FQS.html"><img src="../photo/glossy.png"height="30px" width="30px"></a>
+               <a href="FQS.html"><img src="../photo/94065_circle_512x512.png"height="30px" width="30px"></a>
+               <a href="FQS.html"><img src="../photo/639924_media_512x512.png"height="30px" width="30px"></a><br>
+             </div>
+  </footer>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    
+    <link rel="stylesheet" href="../css/styles.css">
+        
+
+</head>
+<body>
+    <div class="header"> <marquee>Welcome to ALMatari Supermarket</marquee></div>
+               
+    <header align="center">
+      <div class="navigation">
+        <ul >
+     
+             <li><a href="index.html">Home</a></li>
+            <li><a href="Produce.html">produce</a></li>
+            <li><a href="Dairy.html"> Dairy</a></li>
+            <li><a href="Drinks.html"> Drinks </a></li>
+            <li><a href="Cosmetics.html">Cosmetics</a></li>  
+            <li><a href="contact.html">contact</a></li> 
+            <li><a href="Login.html">Login</a></li>
+
+    
+        
+        </ul>
+       </div>
+              </div>
+          
+              
+
+
+              <div  >
+          
+                <div class="form" >
+                 <form action="http://www.w3schools.com/html/action_page.php">
+           <fieldset>
+            
+             <legend style="text-align:center ;font-size:30px">all fields are requierd:</legend>
+             address:<br>
+             <input type="text" name="firstname"id="address" name="address" required>
+
+             <br><br>
+            <label> phone:</label><br>
+             <input type="tel" name="phone" id="phone" name="phone" required>
+             <br><br>
+              <label>  E-mail:</label><br>
+               <input type="email" name="email" autocomplete="off" id="email" name="email" required><br>
+              
+             <br><br>
+               <textarea name="message" rows="10" cols="30" >Message</textarea>
+           <br>
+               <br>
+             <input type="submit" value="Submit" >
+               
+               <br>
+           </fieldset>
+         
+         </form>
+                </div> 
+
+                
+
+<footer >
+  <br><br><br><br><br><br>
+   <div id="footer">
+       <br><br>
+                <p> Design by <a href="/" target="_blank"  color="red" >Abrar ALMatari@gmail.com</a></p>
+                
+             <a href="FQS.html"><img src='../fontawesome-free-7.0.1-web/svgs/brands/facebook-f.svg' height="30px" width="30px"></a>
+             <a href="FQS.html"><img src="../fontawesome-free-7.0.1-web/svgs/brands/google.svg"height="30px" width="30px"></a>
+             <a href="FQS.html"><img src="../fontawesome-free-7.0.1-web/svgs/brands/whatsapp.svg"height="30px" width="30px"></a>
+             <a href="FQS.html"><img src="../fontawesome-free-7.0.1-web/svgs/brands/instagram.svg"height="30px" width="30px"></a><br>
+           </div>
+</footer>
+
+
+
+
+
+</body>
+</html>

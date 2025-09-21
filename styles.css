@@ -1,0 +1,286 @@
+  
+ 
+/* إعادة ضبط */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Tahoma", sans-serif;
+}
+
+
+
+
+.header
+{
+    background:rgb(216, 112, 173);
+    color:rgb(175, 170, 170);
+    font-size:100px;
+    text-align:center;
+    padding: 1px;
+}
+
+ul{list-style:none;margin:20;padding:0}
+ul li {display:inline;padding:50px}
+
+
+
+.navigation ul li
+ {
+                   
+    display: inline-block; 
+     width: 150px;
+     margin: 15px;
+     padding: 0px;
+}
+.navigation ul li a
+ {
+               
+   color:black;
+   text-decoration:none;
+   margin-right: 50px;
+   font-size: 30px; 
+  transition: all 2s ease; 
+  }
+ .navigation ul li a:hover
+{           
+    color:blue;
+    font-size: 40px;
+}
+.navigation
+{
+    color:black;
+   
+    width: 1300px;
+    height: 150px;
+    float: right;
+    margin: 20px;
+	
+    border-bottom-color:#FFB6C1;
+    border-top-color:#FFB6C1;
+    border-top-style: solid;
+    border-right-style:none;
+    border-bottom-style:solid;
+    border-left-style:none;
+ font-weight:bold;
+}
+.navigation1
+{
+
+  color:black;
+
+    width: 1500px;
+    height: 120px;
+    float: right;
+    margin: 20px;
+    
+ font-weight:bold;
+
+}**
+.navigation1 ul li
+ {
+                   
+    display: inline-block; 
+     width: 120px;
+     margin: 12px;
+     padding: 0px;
+}
+.navigation1 ul li a
+ {
+               
+   color:rgba(167, 20, 123, 0.733);
+   text-decoration:none;
+   margin-right: 60px;
+   font-size: 30px; 
+  transition: all 2s ease; 
+  }
+  .navigation1 ul li a:hover
+  {           
+      color:deeppink;
+      font-size: 40px;
+  }
+
+body.om
+{
+    background-image:url(1.jpg) ;
+    background-repeat: no-repeat;
+    
+}
+body
+{
+  background-size:cover;
+    background-color:white;
+    
+}
+.log a{
+
+	color:red;
+	font-size:30px;
+
+	text-align:left;
+}
+
+
+.log a:hover{
+     color:blue;}
+.search {
+ border: 2px solid red;
+
+}	
+
+#clear
+     {
+clear: both;
+}
+
+.form{
+  color: crimson;
+  margin: 50px;
+  padding-bottom: none;
+  border-top: 700px;
+  background-color: pink;
+  font-size: 20px;
+  font-weight: bold;
+}
+        
+        .item
+        {
+            height: 300px;
+            width: 520px;
+            padding: 10px;
+            margin: 20px;
+            float: left;
+            font-size: 20px;
+            padding-top: 70px;
+            padding-bottom: 10px;
+            text-align: center;
+            
+            
+            
+        }
+
+       
+            
+          /*home*/
+         .item h1{
+
+            text-align: center;
+            color:rgb(255, 0, 140);
+          }
+            .item h1 p{
+                            
+          color:pink;
+                            
+         font-weight: bold;
+                        
+        }
+        .img 
+        {
+         margin: 20px;
+         border: 4px solid black;
+        float:left;
+         width: 300px;
+        margin:50px;
+         }
+        .img:hover
+         {
+         border: 2px solid red;
+        }
+        .desc 
+        {
+           padding: 15px;
+           text-align: center;
+       }
+        span
+        {
+          
+           font-size: 23px;
+           color:black;
+           font-family: cursive;
+       }
+        span:hover
+        {
+           color:red;
+       }                  
+      
+            
+              
+       #footer
+       {
+          
+          text-align: center;
+       
+           font-size:10px;
+           background:(crimson);
+          
+           color:black;
+            height:300px;                
+       }
+      
+       #clear
+       {
+           clear: both;
+       }
+             /* form */
+                 
+                     .form
+               {
+                
+                 color: black;
+                  margin: 50px;
+                  padding-bottom:none;
+        
+                  
+                 border-top: 700px;
+                   background-color:pink;
+             font-size:20px;
+             font-weight:bold;}
+               div.sub
+               {
+                   background-image: "1.jpg";
+               }
+               .contain{
+                display: flex;
+                flex-direction: row;
+                flex-direction: ;
+
+                
+/*
+  قواعد لتنسيق الصفحة على شاشات الجوال (بعرض 768px أو أقل) 
+*/
+@media (max-width: 768px) {
+  /* تعديل شريط التنقل (Navigation) */
+  .navigation ul {
+    flex-direction: column; /* ترتيب الروابط عمودياً */
+    align-items: center;    /* توسيط الروابط في المنتصف */
+    padding: 0;
+  }
+  
+  .navigation li {
+
+    margin: 10px 0; /* إضافة مسافة بين الروابط */
+  }
+  
+  /* تعديل تنسيق عناصر المنتجات (Items) */
+  .log .item {
+    width: 90%; /* جعل كل عنصر يأخذ عرض شبه كامل للشاشة مع هامش بسيط */
+    margin: 10px auto; /* توسيط العناصر */
+  }
+
+  /* جعل الصور تتجاوب مع حجم الشاشة */
+  .item img {
+    max-width: 100%; /* ضمان أن الصورة لا تتجاوز عرض العنصر الأب */
+    height: auto; /* الحفاظ على أبعاد الصورة الأصلية */
+  }
+  
+  /* تعديل حجم الخطوط ليكون أفضل للقراءة */
+  body {
+    font-size: 16px; 
+
+  }
+  
+  h1 {
+    font-size: 24px;
+  }
+}
+
